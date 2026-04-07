@@ -113,7 +113,7 @@ log stream --predicate 'process == "VocalFlow"' --level debug
 Sources/VocalFlow/
 ├── main.swift              # Entry point
 ├── AppDelegate.swift       # App lifecycle
-├── AppState.swift 
+├── AppState.swift          # Shared state, settings persistence
 ├── HotkeyManager.swift     # Global modifier-key monitor
 ├── AudioEngine.swift       # Microphone capture (AVAudioEngine)
 ├── DeepgramService.swift   # WebSocket streaming to Deepgram
